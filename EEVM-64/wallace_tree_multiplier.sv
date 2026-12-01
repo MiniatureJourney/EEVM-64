@@ -141,7 +141,7 @@ module wallace_tree_multiplier #(
         signed_a = 1'b0;
         signed_b = 1'b0;
         case (op_sel)
-            OP_MULH: begin signed_a = 1'b1; signed_b = 1'b1; end
+            OP_MUL, OP_MULH: begin signed_a = 1'b1; signed_b = 1'b1; end
             OP_MULHSU: begin signed_a = 1'b1; signed_b = 1'b0; end
             default: begin signed_a = 1'b0; signed_b = 1'b0; end
         endcase
