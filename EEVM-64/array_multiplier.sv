@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 
 // =============================================================================
-// EEVM-64 — Phase 2, Block 16
+// EEVM-64 - Phase 2, Block 16
 // Conventional unsigned row-array multiplier and RV64 M-extension wrapper.
 //
 // The core generates every partial-product row with AND gates. Each row is
@@ -97,7 +97,7 @@ module array_multiplier #(
         signed_a = 1'b0;
         signed_b = 1'b0;
         case (op_sel)
-            OP_MULH: begin
+            OP_MUL, OP_MULH: begin
                 signed_a = 1'b1;
                 signed_b = 1'b1;
             end
@@ -214,3 +214,4 @@ module array_multiplier #(
         end
     endgenerate
 endmodule
+
