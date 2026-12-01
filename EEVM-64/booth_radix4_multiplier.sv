@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 
 // =============================================================================
-// EEVM-64 — Phase 2, Block 17
+// EEVM-64 - Phase 2, Block 17
 // Radix-4 modified Booth multiplier baseline.
 //
 // Core structure:
@@ -166,7 +166,7 @@ module booth_radix4_multiplier #(
         signed_a = 1'b0;
         signed_b = 1'b0;
         case (op_sel)
-            OP_MULH: begin
+            OP_MUL, OP_MULH: begin
                 signed_a = 1'b1;
                 signed_b = 1'b1;
             end
